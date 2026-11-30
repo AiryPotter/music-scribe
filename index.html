@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Music Scribe Studio has moved</title>
+  <script>
+    // Music Scribe is now Music Scribe Studio: send every old link to the same page at the new address.
+    (function () {
+      var p = location.pathname, old = '/music-scribe/', i = p.toLowerCase().indexOf(old);
+      var rest = i >= 0 ? p.slice(i + old.length) : '';
+      rest = rest.replace(/(^|\/)index\.html$/i, '$1');
+      location.replace('/music-scribe-studio/' + rest + location.search + location.hash);
+    })();
+  </script>
+  <link rel="canonical" href="https://airypotter.github.io/music-scribe-studio/">
+  <style>body{font-family:Georgia,serif;background:#efe0b9;color:#2b1d14;text-align:center;padding:40px 16px;line-height:1.5}a{color:#7a1f2b}</style>
+</head>
+<body>
+  <h1>Music Scribe is now Music Scribe Studio</h1>
+  <p>Taking you there…</p>
+  <p><a href="/music-scribe-studio/">Open Music Scribe Studio</a> · <a href="/music-scribe-studio/ios/">iPhone edition</a></p>
+  <p>Your saved takes are still there. On a phone, add the new page to your home screen and delete the old icon.</p>
+</body>
+</html>
